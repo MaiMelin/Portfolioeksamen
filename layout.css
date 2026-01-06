@@ -1,0 +1,268 @@
+/* --- 1. GRUNDLÆGGENDE NULSTILLING --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+/* --- 2. HEADER & NAVIGATION (Sticky og synlig) --- */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  background-color: white;
+  border-bottom: 0.2px solid black;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 65px; /* Sikrer at headeren har en højde */
+}
+
+.logo img {
+  width: 50px;
+  height: auto;
+  display: block;
+  border: 0.2px solid black;
+}
+
+.menu {
+  display: flex;
+  gap: 1.5rem; /* Mindre afstand på mobil */
+  list-style: none;
+}
+
+.menu a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+  /* Du kan også ændre farven her, hvis det skal matche dit tema */
+  color: #d9d9d9;
+}
+
+/* --- 3. MOBIL LAYOUT (STANDARD - 1 KOLONNE) --- */
+.projekter-grid,
+.ommig-grid,
+.tema2-grid {
+  display: grid;
+  grid-template-columns: 1fr; /* Alt stables lodret på mobil */
+  gap: 2rem;
+  padding: 2rem 20px;
+  max-width: 100%;
+}
+
+.projekter-grid,
+.tema2-grid {
+  text-align: center;
+}
+.forside_hvid {
+  position: relative; /* Vigtigt ornament-positionering */
+  padding: 2rem 1.5rem;
+  background-color: white;
+}
+
+.ornament {
+  display: none; /* Skjult på mobil  */
+}
+
+.projekt img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.tema2-grid p,
+h2,
+img {
+  display: flex;
+  flex-direction: column; /* Stiller overskrift, tekst og billeder under hinanden */
+  align-items: center; /* Centrerer alt vandret */
+  text-align: center;
+  max-width: 90%;
+  margin: 0 auto; /* Centrerer hele tekst-blokken på skærmen */
+}
+
+/* --- MOBIL LAYOUT --- */
+.ommig-grid,
+.cv-grid-container {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  gap: 2rem;
+}
+
+.ommig-billede img {
+  width: 100%;
+  height: auto;
+}
+
+/* ========================= */
+/* OM MIG – MOBILE FIRST */
+/* ========================= */
+
+.ommig {
+  padding: 2rem 1.5rem;
+}
+
+.ommig-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.ommig-tekst {
+  text-align: center;
+}
+
+.ommig-tekst p {
+  margin-bottom: 1rem;
+}
+
+.ommig-billede img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ========================= */
+/* CV – MOBILE */
+/* ========================= */
+
+.cv {
+  padding: 2rem 1.5rem;
+}
+
+.cv-grid-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.cv h2 {
+  margin-bottom: 1rem;
+}
+
+.kurser-grid ul {
+  padding-left: 1.2rem;
+}
+
+.kurser-grid li {
+  font-family: "Inter", sans-serif;
+  line-height: 1.6;
+}
+
+/* ========================= */
+/* KOMPETENCER – MOBILE */
+/* ========================= */
+
+.kompetencer {
+  padding: 2rem 1.5rem;
+}
+
+.kompetence {
+  margin-bottom: 2rem;
+}
+
+.kompetence-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dots {
+  display: flex;
+  gap: 5px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.dots li {
+  width: 8px;
+  height: 8px;
+  border: 1px solid black;
+  border-radius: 50%;
+}
+
+.dots .filled {
+  background-color: #f4c6d8; /* din lyserøde */
+}
+
+/* --- DESKTOP LAYOUT --- */
+@media (min-width: 800px) {
+  .ommig-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr; /* Tekst fylder lidt mere end billede */
+    align-items: center;
+    max-width: 1000px;
+    margin: 4rem auto;
+    gap: 50px;
+  }
+
+  .cv-grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 1000px;
+    margin: 0 auto;
+    gap: 80px;
+  }
+
+  .kompetence-liste {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 1000px;
+    margin: 0 auto;
+    gap: 40px;
+  }
+}
+
+/* --- 4. DESKTOP LAYOUT (MEDIA QUERY - MIN-WIDTH 800px) --- */
+@media (min-width: 800px) {
+  .menu {
+    gap: 7rem; /* Din originale afstand på desktop */
+  }
+
+  /* Grids skifter til 2 kolonner på desktop */
+  .projekter-grid,
+  .ommig-grid,
+  .tema2-grid {
+    grid-template-columns: 1fr 1fr;
+    max-width: 1000px;
+    margin: 0 auto;
+    gap: 3rem;
+  }
+
+  .forside_hvid {
+    max-width: 1100px;
+    margin: 100px auto;
+    border: 1px solid black;
+    padding: 4rem 6rem;
+    position: relative;
+  }
+
+  /* ORNAMENT POSITIONERING ( desktop) */
+  .ornament {
+    display: block;
+    position: absolute;
+    top: -15px;
+    width: 40px;
+  }
+
+  .ornament.left {
+    left: -20px;
+  }
+
+  .ornament.right {
+    right: -20px;
+    transform: scaleX(-1); /* Spejlvender */
+  }
+}

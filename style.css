@@ -1,0 +1,226 @@
+/* --- 1. FONTE --- */
+@font-face {
+  font-family: "Kapakana";
+  src: url("font/Kapakana/Kapakana-VariableFont_wght.ttf") format("truetype");
+}
+
+/* --- 2. TYPOGRAFI (GÆLDER MOBIL + DESKTOP) --- */
+h1 {
+  font-family: "Kapakana", serif;
+  font-weight: 400;
+  font-size: 2.2rem;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/**TEKST**/
+
+.tema2-tekst {
+  max-width: 90%; /* Sørger for den ikke rammer kanten på mobil */
+  margin: 2rem auto; /* Centrerer blokken og giver luft i top/bund */
+  text-align: center; /* Centreret tekst på mobil som i prototypen */
+}
+
+.tema2-tekst h2 {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.tema2-tekst p {
+  line-height: 1.8; /* Mere luft mellem linjerne som i prototypen */
+}
+
+p {
+  font-family: "Inter", sans-serif;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+.projekter-grid a {
+  text-decoration: none !important;
+  color: black !important;
+}
+
+.kurserbold {
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+.projekt p {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.komp {
+  font-weight: bold;
+}
+.forside-projekt-tekst,
+p {
+  max-width: 640px;
+  text-align: center;
+  margin: 0 auto;
+}
+
+/* --- 3. SEKTIONER (GÆLDER MOBIL STANDARD) --- */
+
+/**FORSIDE***/
+.forside_lyseroed {
+  background-color: #ffebf5;
+  padding: 5rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/**TEMA BAGGRUND***/
+
+.tema2 {
+  background-color: #ffebf5;
+}
+
+.tema3 {
+  background-color: #ffebf5;
+}
+
+.tema5 {
+  background-color: #ffebf5;
+}
+
+.ommig-header {
+  background-color: #ffebf5;
+}
+
+.skillelinje {
+  border: none;
+  border-top: 1px solid black; /* Selve stregen fra prototypen */
+  margin: 3rem auto; /* Giver luft over og under stregen */
+  width: 90%; /* Sørger for den flugter med teksten i siderne */
+  display: block;
+}
+
+/* --- TEMA NAVIGATION (BUND) --- */
+.tema-navigation {
+  display: flex;
+  justify-content: space-between; /* Skubber dem til hver sin side */
+  align-items: center;
+  max-width: 900px; /* Sørger for de ikke flyver for langt væk på desktop */
+  margin: 4rem auto; /* Luft over/under og centreret på siden */
+  padding: 0 20px;
+}
+
+/**TEMA 2**/
+/* Styling af knappen (Næste tema) */
+.nav-knap {
+  text-decoration: none;
+  color: black;
+  border: 1px solid black;
+  padding: 10px 20px;
+  font-family: "Inter", sans-serif;
+  transition: 0.3s;
+  background-color: #d9d9d9;
+}
+
+.nav-knap:hover {
+  background-color: black;
+  color: #ffebf5;
+}
+
+/* Styling af GitHub linket */
+.github-link {
+  text-decoration: underline; /* Gør det tydeligt det er et link */
+  color: black;
+  font-family: "Inter", sans-serif;
+  font-weight: bold;
+}
+
+.github-link:hover {
+  text-decoration: none;
+}
+/* TEMA 2 BOKS - TIL MOBIL */
+.hvid_boks {
+  background-color: white;
+  border: 1px solid black;
+  padding: 30px 20px;
+  text-align: center;
+
+  /* Disse 3 linjer gør den synlig og centreret på mobil */
+  width: 40%;
+  margin: 40px auto; /* 40px luft i top/bund og centreret (auto) i siderne */
+  display: block;
+}
+
+.projekt img {
+  border: 2px solid #ffebf5;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+/* --- 4. FOOTER (MOBIL) --- */
+.footer {
+  background: linear-gradient(to top, #000000, #434343, #c0bfbf, #f3f2f2);
+  padding: 2rem;
+  color: white;
+  text-align: center;
+}
+
+.footer {
+  text-align: right;
+}
+
+.footer p {
+  text-align: right;
+  padding-right: 25px;
+}
+
+.cursive {
+  font-family: "Kapakana", serif;
+  font-size: 1.5rem;
+}
+
+.multimedie {
+  font-family: "Inter", sans-serif;
+  font-size: 0.7rem;
+}
+
+/* ====================================================== */
+/* --- 5. DESKTOP JUSTERINGER (KUN NÅR SKÆRM > 800px) --- */
+/* ====================================================== */
+@media (min-width: 800px) {
+  h1 {
+    font-size: 4rem;
+  }
+
+  .forside_lyseroed {
+    padding: 15rem 3rem;
+  }
+
+  .tema-tekst {
+    max-width: 800px;
+    text-align: left;
+    margin-top: 3rem;
+  }
+
+  .tema2 h2 {
+    text-align: center;
+  }
+
+  .hvid_boks {
+    padding: 60px 80px;
+    width: fit-content; /* På computer skal den kun fylde hvad teksten fylder */
+    margin-top: 100px; /* Mere luft til headeren på computer */
+    max-width: 1000px;
+  }
+
+  .footer {
+    text-align: right;
+  }
+
+  .footer p {
+    text-align: right;
+    padding-right: 25px;
+  }
+}
